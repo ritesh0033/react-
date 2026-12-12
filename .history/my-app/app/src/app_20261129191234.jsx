@@ -1,0 +1,10 @@
+import { use } from "react";
+import { useState } from "react";
+//when a React component runs, it forgets everything once it finishes displaying on the screen. useState gives your component a memory box to hold onto information—like a score, a user's typed text, or whether a menu is open—and automatically updates the screen whenever that information changes
+
+function App(){
+    const[passowrd, setPassword] = useState("");
+    const[length, setLength]
+
+}
+

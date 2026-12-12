@@ -1,0 +1,37 @@
+
+import { useState } from "react";
+//when a React component runs, it forgets everything 
+// once it finishes displaying on the screen. 
+// useState gives your component a memory box to hold onto information—like a score, a user's typed text, 
+// or whether a menu is open—and automatically updates the screen whenever that information changes
+
+function App(){
+    const[passowrd, setPassword] = useState("");
+    const[length, setLength] = useState(12);
+    const[uppercase, setUppercase] = useState(true);
+    const[loweercase,setLowercase] = useState(true);
+    const[numbers, setNumbers] = useState(true);
+    const[symbols,setSymbols] = useState(true);
+
+
+    function generatePAssowrd(){
+        let characters = ""
+        if(uppercase){
+             characters += "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+        }
+        if(loweercase){
+            characters += "abcdefghijklmnopqrstuvwxyz";
+        }
+        if(numbers){
+             characters += "0123456789";
+            
+        }
+        if(symbols){
+              characters += "!@#$%^&*()_+";
+        }
+        if(characters)
+    }
+
+
+}
+
