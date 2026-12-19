@@ -1,0 +1,80 @@
+/* Reset CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Container */
+.App {
+  background-color: #ffffff;
+  padding: 40px 50px;
+  width: 350px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+.App h1 {
+  color: #333333;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+/* Counter Value */
+.App h2 {
+  font-size: 55px;
+  color: #667eea;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.App button {
+  padding: 12px 20px;
+  margin: 8px;
+  border: none;
+  border-radius: 8px;
+  background-color: #667eea;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.App button:hover {
+  background-color: #4c5fd5;
+  transform: translateY(-3px);
+}
+
+/* Click Effect */
+.App button:active {
+  transform: scale(0.95);
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .App {
+    width: 90%;
+    padding: 30px 20px;
+  }
+
+  .App h1 {
+    font-size: 24px;
+  }
+
+  .App h2 {
+    font-size: 45px;
+  }
+}

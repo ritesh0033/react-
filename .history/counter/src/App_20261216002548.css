@@ -1,0 +1,43 @@
+.App {
+  text-align: center;
+  padding: 20px;
+  background-color: #401590;
+  height : 100vh;
+  text-align: center;
+  color: white;
+  border-radius: 10px;
+
+  
+
+}
+
+.App {
+  background-color: #3214a0;
+  padding: 40px 50px;
+  width: 350px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  Transition: transform 0.3s ease, box-shadow 0.3s ease;
+  
+}
+.App h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+.App button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #fff;
+  color: #401590;
+  transition: background-color 0.3s ease;
+
+}
+.App button:hover {
+  background-color: #401590;
+  color: #fff;  
+}
